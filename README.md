@@ -22,7 +22,7 @@ MirrorVPN — это Android-приложение для быстрого и у�
 
 ## 📦 Установка
 
-Последняя версия приложения доступна в разделе [**Releases**](https://github.com/W1zarDiz/MirrorVPN/releases/tag/v1.0.1).
+Последняя версия приложения доступна в разделе [**Releases**](https://github.com/W1zarDiz/MirrorVPN/releases).
 
 > ⚠️ Для установки необходимо разрешить установку приложений из неизвестных источников.
 
